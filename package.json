@@ -1,0 +1,15 @@
+{
+  "name": "polka-library",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --outfile=dist/app.js --loader:.woff2=file --asset-names=[name] --legal-comments=external",
+    "dev": "npm run build && esbuild src/main.jsx --bundle --outfile=dist/app.js --loader:.woff2=file --asset-names=[name] --servedir=dist --serve=127.0.0.1:5173"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.5",
+    "lucide-react": "0.511.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {"esbuild": "0.25.5"}
+}
